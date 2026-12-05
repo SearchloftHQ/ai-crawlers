@@ -1,0 +1,25 @@
+# Generated from https://github.com/SearchloftHQ/ai-crawlers (updated 2026-12-05)
+# Appear in AI search answers, but opt out of model training.
+# Note: Google-Extended also controls Gemini grounding, so blocking it may reduce how often Gemini cites you.
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+Allow: /
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Meta-ExternalAgent
+User-agent: CCBot
+User-agent: Bytespider
+Disallow: /
